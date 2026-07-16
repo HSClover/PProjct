@@ -29,6 +29,10 @@ let package = Package(
                 .landscapeRight,
                 .landscapeLeft,
                 .portraitUpsideDown(.when(deviceFamilies: [.pad]))
+            ],
+            capabilities: [
+                .photoLibrary(purposeString: "필기 문서를 선택하여 작업할 수 있습니다."),
+                .camera(purposeString: "문서를 촬영하여 실시간으로 작업할 수 있습니다.")
             ]
         )
     ],
