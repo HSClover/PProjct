@@ -2,11 +2,14 @@ import SwiftUI
 
 @main
 struct DocumentScannerApp: App {
+    
+    init() {
+        UserDefaults.standard.set(["ko-KR"], forKey: "AppleLanguages")
+    }
+    
     var body: some Scene {
         WindowGroup {
-            // 앱이 켜지면 가장 먼저 보여줄 화면을 지정합니다.
             MainDashboardView()
         }
     }
 }
-

@@ -10,7 +10,6 @@ struct ScannedPage: Identifiable, Equatable {
     }
 }
 
-// 옵션 이름을 '반영', '미반영'으로 원복
 enum HandwritingMode: String, CaseIterable, Identifiable {
     case preserve = "반영"
     case replaceWithFont = "미반영"
@@ -41,6 +40,7 @@ struct ScanSettings {
         if let firstFont = availableFonts.first {
             self.selectedFont = firstFont
         } else {
+            // 추후에 폴더 추가 해야함
             self.selectedFont = "시스템 기본 폰트"
             self.availableFonts = ["시스템 기본 폰트"]
         }

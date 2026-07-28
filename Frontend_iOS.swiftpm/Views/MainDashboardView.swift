@@ -28,7 +28,6 @@ struct MainDashboardView: View {
                 Section(header: Text("작업 모드")) {
                     Toggle("온디바이스 연산 (오프라인)", isOn: $settings.isOnDeviceMode)
                     
-                    // 💡 수정된 UI: 왼쪽에 제목, 오른쪽에 버튼 배치
                     HStack {
                         Text("원본 글씨체")
                         Spacer()
@@ -38,8 +37,8 @@ struct MainDashboardView: View {
                             }
                         }
                         .pickerStyle(.segmented)
-                        .labelsHidden() // 기존 기본 제공되는 라벨 숨김
-                        .frame(maxWidth: 160) // 우측 버튼의 크기 제한
+                        .labelsHidden()
+                        .frame(maxWidth: 160)
                     }
                     
                     if settings.handwritingMode == .replaceWithFont {
